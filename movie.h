@@ -1,0 +1,26 @@
+#pragma once
+#include <string>
+
+class Movie {
+private:
+    int id;
+    std::string title;
+    std::string genre;
+    int releaseYear;
+
+    double totalRating;
+    int ratingCount;
+
+public:
+    Movie();
+    Movie(int id, const std::string& title,
+          const std::string& genre, int year);
+
+    void addRating(double r);
+    double getAverageRating() const;
+
+    int getId() const;
+    std::string getTitle() const;
+
+    void display() const;
+};
